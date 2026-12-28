@@ -1,0 +1,6 @@
+{
+  "name": "Smart Railway",
+  "description": "Indian railway travel companion with train search, station selection, reference timetables, Tatkal booking reminders, PNR & live status portal links, and English, Hindi, and Marathi support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

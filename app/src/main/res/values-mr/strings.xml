@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Railway</string>
+    <string name="tatkal_channel_name">तत्काळ बुकिंग रिमाइंडर</string>
+    <string name="tatkal_channel_description">एसी (सकाळी 10:00 IST) आणि स्लीपर (सकाळी 11:00 IST) तत्काळ बुकिंग विंडो उघडण्यापूर्वी स्थानिक सूचना.</string>
+    <string name="tatkal_notification_title">तत्काळ रिमाइंडर: %1$s</string>
+    <string name="tatkal_notification_body">%1$s विंडो लवकरच उघडेल. अधिकृत IRCTC वेबसाइट स्वतः उघडा.</string>
+    <string name="hero_image_desc">पुलावरून जाणारी आधुनिक निळी आणि पांढरी एक्सप्रेस ट्रेन</string>
+</resources>

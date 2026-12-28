@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Railway</string>
+    <string name="tatkal_channel_name">Tatkal Booking Reminders</string>
+    <string name="tatkal_channel_description">Local alerts before AC (10:00 AM IST) and Sleeper (11:00 AM IST) Tatkal booking windows open.</string>
+    <string name="tatkal_notification_title">Tatkal Reminder: %1$s</string>
+    <string name="tatkal_notification_body">%1$s window opens soon. Open official IRCTC manually — Smart Railway never stores login or payment details.</string>
+    <string name="hero_image_desc">Modern blue and white express train crossing a scenic viaduct bridge</string>
+</resources>
